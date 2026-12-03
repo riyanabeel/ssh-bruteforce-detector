@@ -1,0 +1,8 @@
+2026-12-03T10:00:01Z server01 sshd[101]: Failed password for invalid user admin from 198.51.100.42 port 51201 ssh2
+2026-12-03T10:00:10Z server01 sshd[102]: Failed password for invalid user root from 198.51.100.42 port 51202 ssh2
+2026-12-03T10:00:18Z server01 sshd[103]: Failed password for invalid user ubuntu from 198.51.100.42 port 51203 ssh2
+2026-12-03T10:00:25Z server01 sshd[104]: Failed password for invalid user postgres from 198.51.100.42 port 51204 ssh2
+2026-12-03T10:00:31Z server01 sshd[105]: Failed password for invalid user admin from 198.51.100.42 port 51205 ssh2
+2026-12-03T10:00:40Z server01 sshd[106]: Failed password for invalid user test from 198.51.100.42 port 51206 ssh2
+2026-12-03T10:01:05Z server01 sshd[107]: Failed password for invalid user guest from 203.0.113.10 port 49111 ssh2
+2026-12-03T10:02:12Z server01 sshd[108]: Failed password for invalid user guest from 203.0.113.10 port 49112 ssh2
